@@ -7,6 +7,7 @@ import os
 from pathlib import Path
 
 # One word, 11 characters, within the 24 character limit.
+# Entry verified locally: entry.txt is exactly 11 bytes, no trailing newline.
 # Written with no trailing newline; deterministic, no network.
 LINE = "Upgradeable"
 
